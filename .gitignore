@@ -1,0 +1,8 @@
+# FreeCAD
+*.FCBak
+*.autosave
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
